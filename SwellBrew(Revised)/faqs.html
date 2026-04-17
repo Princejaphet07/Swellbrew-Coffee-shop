@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <link rel="icon" href="Images/favicon.png"/>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>SwellBrew</title>
+            <link rel="stylesheet" href="faqs.css">
+            <link rel="preconnect" href="https://fonts.googleapis.com">
+            <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+            <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+            <link rel="preconnect" href="https://fonts.googleapis.com">
+            <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+            <link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+            <link rel="preconnect" href="https://fonts.googleapis.com">
+            <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+            <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <nav><!--Nav bar-->
+            <a href="home.html"><img id="logo" src="Images\logo.png" width="120px"></a>
+            <div class="dropdown">
+                <img src="../Images/burgir.png" class="dropbtn"/>
+                <div id="myDropdown" class="dropdown-content">
+                    <ul class="linkss">
+                        <li><a id="home" href="home.html">HOME</a>
+                            <ul>
+                                <li><a id="nav-gal" href="home.html#sec-gallery">GALLERY</a></li>
+                                <li><a href="home.html#sec-aboutUs">ABOUT US</a></li>
+                                <li><a href="home.html#sec-reviews">REVIEWS</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="menu.html">MENU</a></li>
+                        <li><a href="faqs.html" id="nav-faqs">FAQ's</a></li>
+                        <li><a href="contact-us.html">CONTACT</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <main>
+            <div class="header">
+                <p id="main-text">Do you have questions?</p>
+                <p id="sub-text">Below you’ll find answers to the most frequently asked questions  you may <br>have on SwellBrew. Also feel free to check out our Facebook and Instagram. <br>If you still can’t find the answer you’re looking for just Contact us.</p>
+            </div>
+
+            <div class="main-content">
+                <div class="col">
+                    <div class="row">
+                        <p id="question"><span>Do you do online ordering?</span><span><img src="Images/drop.png" id="open1"></span></p>
+                        
+                        <div class="answer" id="dropAnswer1">
+                            <p>At the moment, we don't offer online ordering through our website. However, you can view our menu, browse our gallery, check out customer reviews, and find our contact information on our website. If you have any questions or would like to place an order, feel free to give us a call at 0956 038 1739 or visit us in person. We're here to assist you and look forward to welcoming you to our coffee shop</p>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <p id="question"><span>What are your opening hours?</span><span><img src="Images/drop.png" id="open2"></span></p>
+                        <div class="answer" id="dropAnswer2">
+                            <p>We're open from 7:00AM to 11:00PM Monday to Saturday.</p>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <p id="question"><span>Where are you located? Do you have multiple locations?</span><span><img src="Images/drop.png" id="open3"></span></p>
+                        <div class="answer" id="dropAnswer3">
+                            <p>Our coffee shop is located at 54 A., VILLALON DRIVE CAPITOL SITE, CEBU CITY. Currently, we have one location.</p>
+                        </div>
+                    
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="row">
+                        <p id="question"><span>Do you offer any specialty drinks or seasonal beverages?</span><span><img src="Images/drop.png" id="open4"></span></p>
+                        <div class="answer" id="dropAnswer4">
+                            <p>Yes, we have a selection of specialty drinks and seasonal beverages. Check our menu for current offerings.</p>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <p id="question"><span>Do you provide Wi-Fi for customers?</span><span><img src="Images/drop.png" id="open5"></span></p>
+                        <div class="answer" id="dropAnswer5">
+                            <p>Yes, we offer complimentary Wi-Fi for our customers.</p>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <p id="question"><span>What are your payment methods?</span><span><img src="Images/drop.png" id="open6" ></span></p>
+                        <div class="answer" id="dropAnswer6">
+                            <p>We accept payments through Cash and Gcash.</p>
+                        </div>
+                      
+                    
+                    </div>
+                    
+                </div>
+
+            </div>
+        </main>
+        <script>
+            document.getElementById('open1').addEventListener('click', function() {
+           var answer = document.querySelector('#dropAnswer1');
+           if (answer.style.display === 'block') {
+               answer.style.display = 'none';
+           } else {
+               answer.style.display = 'block';
+           }
+           });
+
+           document.getElementById('open2').addEventListener('click', function() {
+           var answer = document.querySelector('#dropAnswer2');
+           if (answer.style.display === 'block') {
+               answer.style.display = 'none';
+           } else {
+               answer.style.display = 'block';
+           }
+           });
+
+           document.getElementById('open3').addEventListener('click', function() {
+           var answer = document.querySelector('#dropAnswer3');
+           if (answer.style.display === 'block') {
+               answer.style.display = 'none';
+           } else {
+               answer.style.display = 'block';
+           }
+           });
+
+           document.getElementById('open4').addEventListener('click', function() {
+           var answer = document.querySelector('#dropAnswer4');
+           if (answer.style.display === 'block') {
+               answer.style.display = 'none';
+           } else {
+               answer.style.display = 'block';
+           }
+           });
+
+           document.getElementById('open5').addEventListener('click', function() {
+           var answer = document.querySelector('#dropAnswer5');
+           if (answer.style.display === 'block') {
+               answer.style.display = 'none';
+           } else {
+               answer.style.display = 'block';
+           }
+           });
+
+           document.getElementById('open6').addEventListener('click', function() {
+           var answer = document.querySelector('#dropAnswer6');
+           if (answer.style.display === 'block') {
+               answer.style.display = 'none';
+           } else {
+               answer.style.display = 'block';
+           }
+           });
+       </script>
+       <footer>
+        <div class="foot-container">
+            <div class="foot-col">
+                <p id="follow"><span>FOLLOW AND </span><br><span> CONTACT US AT</span></p>
+                <a href="https://www.facebook.com/profile.php?id=100087275276870&mibextid=ZbWKwL"><img src="Images/fb.png">SwellBrew</a>
+                <a href="https://www.instagram.com/swellbrew_/?fbclid=IwAR3NpiVlQp8TkFkVipw-mWFctgjdcOGzHY0t5W-poE7AnjP5gsNZz_Idtmw_aem_AWeVYpJ8Zdra_QSlwO_UTPVqfbYJinELkvFO7FYnoe-HKwRK_MF6vvgVtwX4D8BMJxKt3nK2BZq5pk6M0mdjwjOT"><img src="Images/insta.png">SwellBrew</a>
+                <a><img src="Images/email.png">Swelbrew08@gmail.com
+                </a>
+            </div>
+            <div class="foot-col">
+                <p id="open"><span>OPEN FROM MONDAY TO SATURDAY </span><br><span>07:00 AM - 11:00 PM</span></p>
+                <a href="https://maps.app.goo.gl/cD5NnDKSmUKKwhKr5"><img src="Images/loc.png">54 A., VILLALON DRIVE CAPITOL SITE, CEBU CITY</a>
+            </div>
+            <div class="foot-col">
+                <img src="Images/legit-logo.png">
+                <p>Created by VJP © 2022 Copyright | All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+        
+        
+    </body>
+</html>
